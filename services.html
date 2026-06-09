@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | NovaTech Solutions</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fafc;
+color:#1f2937;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(10px);
+box-shadow:0 2px 15px rgba(0,0,0,.05);
+z-index:1000;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#374151;
+margin-left:25px;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#2563eb;
+}
+
+.hero{
+padding:170px 0 100px;
+background:linear-gradient(135deg,#eff6ff,#f5f3ff);
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero span{
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+max-width:750px;
+margin:auto;
+color:#6b7280;
+font-size:18px;
+line-height:1.8;
+}
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.section-title p{
+color:#6b7280;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+transition:.4s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.service-content{
+padding:30px;
+}
+
+.service-content h3{
+margin-bottom:15px;
+}
+
+.service-content p{
+color:#6b7280;
+line-height:1.8;
+}
+
+.features{
+margin-top:15px;
+}
+
+.features li{
+margin-bottom:8px;
+color:#4b5563;
+}
+
+.process{
+background:white;
+}
+
+.process-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.process-card{
+background:#f8fafc;
+padding:35px;
+border-radius:20px;
+text-align:center;
+}
+
+.number{
+width:60px;
+height:60px;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+font-size:24px;
+font-weight:700;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:auto;
+margin-bottom:20px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.why-card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+text-align:center;
+}
+
+.cta{
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+text-align:center;
+}
+
+.cta h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.cta p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:white;
+color:#2563eb;
+text-decoration:none;
+padding:15px 30px;
+border-radius:10px;
+font-weight:600;
+}
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container navbar">
+
+<div class="logo">NovaTech</div>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</div>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>Our <span>Services</span></h1>
+
+<p>
+We provide modern digital solutions designed to help businesses
+build a strong online presence, attract customers, and achieve
+sustainable growth.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>What We Offer</h2>
+<p>Professional solutions tailored to your business needs.</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<img src="web_design.jpg" alt="Web Design">
+
+<div class="service-content">
+
+<h3>Website Design</h3>
+
+<p>
+Beautiful and modern website designs focused on user experience and conversion.
+</p>
+
+<ul class="features">
+<li>Responsive Design</li>
+<li>Modern UI/UX</li>
+<li>Mobile Friendly</li>
+<li>Landing Pages</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="service-card">
+
+<img src="web_dev.jpg" alt="Development">
+
+<div class="service-content">
+
+<h3>Web Development</h3>
+
+<p>
+Fast, secure and scalable websites developed with modern technologies.
+</p>
+
+<ul class="features">
+<li>Custom Development</li>
+<li>Performance Optimization</li>
+<li>Database Integration</li>
+<li>Business Websites</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="service-card">
+
+<img src="seo_opt.png" alt="SEO">
+
+<div class="service-content">
+
+<h3>SEO Optimization</h3>
+
+<p>
+Increase visibility and attract targeted traffic from search engines.
+</p>
+
+<ul class="features">
+<li>Keyword Research</li>
+<li>On-Page SEO</li>
+<li>Technical SEO</li>
+<li>Analytics Reports</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="process">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Our Process</h2>
+<p>How we turn ideas into successful digital products.</p>
+</div>
+
+<div class="process-grid">
+
+<div class="process-card">
+<div class="number">1</div>
+<h3>Discovery</h3>
+<p>Understanding your goals, audience, and business requirements.</p>
+</div>
+
+<div class="process-card">
+<div class="number">2</div>
+<h3>Planning</h3>
+<p>Creating a roadmap and strategy for success.</p>
+</div>
+
+<div class="process-card">
+<div class="number">3</div>
+<h3>Development</h3>
+<p>Designing and building the perfect digital solution.</p>
+</div>
+
+<div class="process-card">
+<div class="number">4</div>
+<h3>Launch</h3>
+<p>Testing, deployment, and ongoing support.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Why Choose Us</h2>
+<p>We focus on results that matter.</p>
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+<h3>Professional Team</h3>
+<p>Experienced specialists delivering high-quality solutions.</p>
+</div>
+
+<div class="why-card">
+<h3>Fast Delivery</h3>
+<p>Efficient workflows to meet deadlines without compromise.</p>
+</div>
+
+<div class="why-card">
+<h3>Client Focused</h3>
+<p>Every project is tailored to client goals and expectations.</p>
+</div>
+
+<div class="why-card">
+<h3>Ongoing Support</h3>
+<p>We continue helping clients after project completion.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<div class="container">
+
+<h2>Let's Build Something Great Together</h2>
+
+<p>
+Ready to elevate your business with professional digital solutions?
+Contact our team today and start your transformation.
+</p>
+
+<a href="contact.html" class="btn">Get In Touch</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 NovaTech Solutions. All Rights Reserved.
+</footer>
+
+</body>
+</html>
